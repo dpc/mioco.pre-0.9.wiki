@@ -1,4 +1,4 @@
-## Contributions welcome!
+## Contributors welcome!
 
 Mioco is looking for contributors.
 
