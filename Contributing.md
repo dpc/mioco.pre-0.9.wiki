@@ -2,6 +2,13 @@
 
 Mioco is looking for contributors.
 
+The project is working, decently documented and known to have active users, but still not production ready. There are already people interested in it's further development.
+
+Rules:
+
+* new API must have documentation and at least basic test coverage
+* existing tests must not be broken
+
 Some tips for newcomers:
 
 * Don't be shy, ask about anything on [mioco gitter channel][mioco gitter].
